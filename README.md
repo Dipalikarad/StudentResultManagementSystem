@@ -1,4 +1,3 @@
-# StudentResultManagementSystem
 # Student Result Management System
 
 ## Project Description
